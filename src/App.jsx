@@ -1,21 +1,20 @@
 import { Routes, Route } from "react-router-dom";
 
-import Home from "./pages/Home";
-import Login from "./pages/Login";
-import Register from "./pages/Register";
-import Dashboard from "./pages/Dashboard";
-import Plans from "./pages/Plans";
-import PlanDetails from "./pages/PlanDetails";
-import Progress from "./pages/Progress";
-import Profile from "./pages/Profile";
-import WorkoutLog from "./pages/WorkoutLog";
-import NotFound from "./pages/NotFound";
-import WorkoutHistory from "./pages/WorkoutHistory";
+import Home from "./pages/Home.jsx";
+import Login from "./pages/LoginPage.jsx";
+import Register from "./pages/Register.jsx";
+import Dashboard from "./pages/Dashboard.jsx";
+import Plans from "./pages/Plans.jsx";
+import PlanDetails from "./pages/PlanDetails.jsx";
+import Progress from "./pages/Progress.jsx";
+import Profile from "./pages/Profile.jsx";
+import WorkoutLog from "./pages/WorkoutLog.jsx";
+import NotFound from "./pages/NotFound.jsx";
+import WorkoutHistory from "./pages/WorkoutHistory.jsx";
 
 function App() {
   return (
     <Routes>
-
       {/* Home */}
       <Route path="/" element={<Home />} />
 
@@ -39,10 +38,11 @@ function App() {
       {/* Profile */}
       <Route path="/profile" element={<Profile />} />
 
-      {/* 404 */}
-      <Route path="*" element={<NotFound />} />
+      {/* History */}
       <Route path="/history" element={<WorkoutHistory />} />
 
+      {/* 404 */}
+      <Route path="*" element={<NotFound />} />
     </Routes>
   );
 }
