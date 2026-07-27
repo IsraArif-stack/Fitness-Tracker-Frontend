@@ -1,0 +1,173 @@
+/* ==========================
+   Workout Log Page
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+}
+
+/* Background */
+
+.workout-container{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+    background:linear-gradient(135deg,#edf3fb,#dbe8f7);
+}
+
+/* Card */
+
+.workout-card{
+    width:600px;
+    background:#fff;
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
+}
+
+/* Heading */
+
+.workout-title{
+    text-align:center;
+    font-size:52px;
+    margin-bottom:35px;
+    color:#222;
+}
+
+/* Form */
+
+.workout-form{
+    display:flex;
+    flex-direction:column;
+}
+
+/* Labels */
+
+.workout-form label{
+    font-size:19px;
+    font-weight:bold;
+    color:#333;
+    margin-bottom:10px;
+}
+
+/* Inputs */
+
+.workout-form input,
+.workout-form select{
+    width:100%;
+    height:55px;
+    padding:0 18px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    font-size:17px;
+    margin-bottom:22px;
+    outline:none;
+    transition:.3s;
+    background:#fff;
+}
+
+.workout-form input:focus,
+.workout-form select:focus{
+    border-color:#e53935;
+    box-shadow:0 0 10px rgba(229,57,53,.25);
+}
+
+/* Calories Box */
+
+.calorie-box{
+    width:100%;
+    padding:18px;
+    margin-bottom:22px;
+    border-radius:10px;
+    background:#e8f5e9;
+    border:2px solid #81c784;
+    color:#2e7d32;
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+}
+
+/* Save Button */
+
+.workout-btn{
+    width:100%;
+    height:55px;
+    border:none;
+    border-radius:10px;
+    background:#e53935;
+    color:#fff;
+    font-size:19px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+    margin-top:10px;
+}
+
+.workout-btn:hover{
+    background:#c62828;
+    transform:translateY(-2px);
+}
+
+/* Back Button */
+
+.back-btn{
+    width:100%;
+    height:55px;
+    border:none;
+    border-radius:10px;
+    background:#333;
+    color:#fff;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+    margin-top:15px;
+}
+
+.back-btn:hover{
+    background:#111;
+    transform:translateY(-2px);
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.workout-card{
+    width:100%;
+    padding:25px;
+}
+
+.workout-title{
+    font-size:38px;
+}
+
+.workout-form label{
+    font-size:17px;
+}
+
+.workout-form input,
+.workout-form select{
+    height:50px;
+    font-size:16px;
+}
+
+.calorie-box{
+    font-size:18px;
+}
+
+.workout-btn,
+.back-btn{
+    height:50px;
+    font-size:17px;
+}
+
+}

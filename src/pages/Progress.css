@@ -1,0 +1,67 @@
+.progress-container{
+
+min-height:100vh;
+background:#f4f4f4;
+padding:40px;
+
+}
+
+
+.progress-container h1{
+
+text-align:center;
+margin-bottom:40px;
+
+}
+
+
+
+.stats-grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+
+}
+
+
+
+.stat-card{
+
+background:white;
+padding:25px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+}
+
+
+
+.stat-card h2{
+
+font-size:35px;
+
+}
+
+
+
+.stat-card p{
+
+font-size:35px;
+font-weight:bold;
+color:#e53935;
+
+}
+
+
+
+.chart-card{
+
+margin-top:40px;
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+}
